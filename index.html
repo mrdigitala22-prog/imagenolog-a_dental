@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Imagenología Dental | Laboratorio Dental en Yecapixtla</title>
+  <meta name="description" content="Imagenología Dental en Yecapixtla, Morelos. Laboratorio dental especializado en estudios de imagen para diagnóstico odontológico. Contáctanos al 735 205 8766." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="header" id="header">
+    <nav class="navbar">
+      <a href="#inicio" class="logo" aria-label="Ir al inicio">
+        <img src="img/logo.png" alt="Logo Imagenología Dental" />
+        <span>Imagenología Dental</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <a class="nav-cta" href="tel:7352058766">
+        Llamar <i class="fa-solid fa-phone"></i>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Laboratorio dental en Yecapixtla, Morelos</p>
+          <h1>Imagenología dental con atención clara y confiable.</h1>
+          <p class="hero-description">
+            Estudios dentales de imagen para apoyar el diagnóstico odontológico, con atención profesional, rápida y cercana.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/527352058766?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20imagenolog%C3%ADa%20dental." target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp"></i> Enviar WhatsApp
+            </a>
+            <a class="btn btn-glass" href="#servicios">Ver servicios</a>
+          </div>
+
+          <div class="hero-tags">
+            <span>Radiografías dentales</span>
+            <span>Apoyo al diagnóstico</span>
+            <span>Atención profesional</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Información rápida">
+          <div class="open-badge"><span></span> Abierto · Cierra a las 6:00 p.m.</div>
+          <h2>Imagenología Dental</h2>
+          <p>Laboratorio dental</p>
+
+          <div class="quick-info">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Carretera Cuautla-Yecapixtla, Centro, 62820 Yecapixtla, Mor.</span>
+          </div>
+          <div class="quick-info">
+            <i class="fa-solid fa-phone"></i>
+            <span>735 205 8766</span>
+          </div>
+          <div class="quick-info">
+            <i class="fa-solid fa-map-pin"></i>
+            <span>V4MJ+PQ Yecapixtla, Morelos</span>
+          </div>
+
+          <a class="card-link" href="https://www.google.com/maps/search/?api=1&query=Imagenolog%C3%ADa%20Dental%20Carretera%20Cuautla-Yecapixtla%20Centro%2062820%20Yecapixtla%20Morelos" target="_blank" rel="noopener">
+            Cómo llegar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="trust-item">
+        <strong>+Claridad</strong>
+        <span>En estudios dentales</span>
+      </div>
+      <div class="trust-item">
+        <strong>Contacto directo</strong>
+        <span>Teléfono y WhatsApp</span>
+      </div>
+      <div class="trust-item">
+        <strong>Yecapixtla</strong>
+        <span>Atención local</span>
+      </div>
+    </section>
+
+    <section class="section services" id="servicios">
+      <div class="section-header">
+        <span>Nuestros servicios</span>
+        <h2>Estudios de imagenología dental</h2>
+        <p>
+          Apoyamos a pacientes y profesionales dentales con estudios de imagen útiles para evaluación, diagnóstico y planeación de tratamientos.
+        </p>
+      </div>
+
+      <div class="service-tabs" aria-label="Filtro de servicios">
+        <button class="tab active" data-filter="todos">Todos</button>
+        <button class="tab" data-filter="imagen">Imagen dental</button>
+        <button class="tab" data-filter="diagnostico">Diagnóstico</button>
+        <button class="tab" data-filter="atencion">Atención</button>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card" data-category="imagen">
+          <img src="img/servicio-1.jpg" alt="Radiografía dental" />
+          <div class="service-body">
+            <span>Imagen dental</span>
+            <h3>Radiografías dentales</h3>
+            <p>Estudios para observar piezas dentales, estructuras óseas y zonas que no pueden revisarse a simple vista.</p>
+            <a href="#contacto">Solicitar información <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-category="diagnostico">
+          <img src="img/servicio-2.jpg" alt="Apoyo para diagnóstico odontológico" />
+          <div class="service-body">
+            <span>Diagnóstico</span>
+            <h3>Apoyo al diagnóstico</h3>
+            <p>Imágenes útiles para que el odontólogo pueda valorar tratamientos y tomar mejores decisiones clínicas.</p>
+            <a href="#contacto">Solicitar información <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-category="atencion">
+          <img src="img/servicio-3.jpg" alt="Atención dental profesional" />
+          <div class="service-body">
+            <span>Atención</span>
+            <h3>Atención profesional</h3>
+            <p>Servicio amable, claro y orientado a que cada paciente tenga una experiencia cómoda durante su visita.</p>
+            <a href="#contacto">Solicitar información <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="nosotros">
+      <div class="about-image">
+        <img src="img/about-dental.jpg" alt="Imagenología dental" />
+      </div>
+
+      <div class="about-content">
+        <span>Sobre nosotros</span>
+        <h2>Atención cercana para pacientes y profesionales dentales.</h2>
+        <p>
+          En Imagenología Dental brindamos estudios de apoyo para el diagnóstico odontológico, ayudando a pacientes y dentistas a obtener información visual clara para sus tratamientos.
+        </p>
+        <p>
+          Estamos ubicados en Yecapixtla, Morelos, sobre la carretera Cuautla-Yecapixtla, con comunicación directa por teléfono y WhatsApp.
+        </p>
+
+        <div class="check-list">
+          <div><i class="fa-solid fa-check"></i> Atención clara y amable</div>
+          <div><i class="fa-solid fa-check"></i> Ubicación accesible</div>
+          <div><i class="fa-solid fa-check"></i> Contacto directo por teléfono o WhatsApp</div>
+        </div>
+
+        <a class="btn btn-primary" href="https://wa.me/527352058766?text=Hola%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20Imagenolog%C3%ADa%20Dental." target="_blank" rel="noopener">
+          Contactar por WhatsApp <i class="fa-brands fa-whatsapp"></i>
+        </a>
+      </div>
+    </section>
+
+    <section class="section location" id="ubicacion">
+      <div class="section-header">
+        <span>Ubicación</span>
+        <h2>Visítanos en Yecapixtla, Morelos</h2>
+        <p>Nos encontramos sobre Carretera Cuautla-Yecapixtla, Centro, 62820 Yecapixtla, Mor.</p>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-card">
+          <h3>Datos del laboratorio</h3>
+
+          <div class="contact-row">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <h4>Dirección</h4>
+              <p>Carretera Cuautla-Yecapixtla, Centro, 62820 Yecapixtla, Mor.</p>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <h4>Horario</h4>
+              <p>Abierto · Cierra a las 6:00 p.m.</p>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <h4>Teléfono</h4>
+              <p>735 205 8766</p>
+            </div>
+          </div>
+
+          <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=Imagenolog%C3%ADa%20Dental%20Carretera%20Cuautla-Yecapixtla%20Centro%2062820%20Yecapixtla%20Morelos" target="_blank" rel="noopener">
+            Abrir en Google Maps <i class="fa-solid fa-location-arrow"></i>
+          </a>
+        </div>
+
+        <div class="map-box">
+          <iframe src="https://www.google.com/maps?q=Carretera%20Cuautla-Yecapixtla%2C%20Centro%2C%2062820%20Yecapixtla%2C%20Morelos&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de Imagenología Dental"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="contact-form-box">
+        <span>Contacto</span>
+        <h2>Agenda o solicita información</h2>
+        <p>Escríbenos por WhatsApp o llámanos para conocer más sobre nuestros servicios de imagenología dental.</p>
+
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Tu nombre" required />
+          <select id="service" required>
+            <option value="">Selecciona un servicio</option>
+            <option value="Radiografías dentales">Radiografías dentales</option>
+            <option value="Apoyo al diagnóstico">Apoyo al diagnóstico</option>
+            <option value="Información general">Información general</option>
+          </select>
+          <textarea id="message" placeholder="Escribe tu mensaje" required></textarea>
+          <button type="submit" class="btn btn-primary">
+            Enviar por WhatsApp <i class="fa-brands fa-whatsapp"></i>
+          </button>
+        </form>
+      </div>
+
+      <div class="contact-direct">
+        <h3>Comunicación directa</h3>
+        <p>También puedes comunicarte directamente con el laboratorio.</p>
+        <a href="tel:7352058766"><i class="fa-solid fa-phone"></i> 735 205 8766</a>
+        <a href="https://wa.me/527352058766" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Imagenolog%C3%ADa%20Dental%20Carretera%20Cuautla-Yecapixtla%20Centro%2062820%20Yecapixtla%20Morelos" target="_blank" rel="noopener"><i class="fa-solid fa-map-location-dot"></i> Ver ubicación</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h3>Imagenología Dental</h3>
+      <p>Laboratorio dental en Yecapixtla, Morelos.</p>
+    </div>
+    <p>© 2026 Imagenología Dental. Todos los derechos reservados.</p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/527352058766?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20sobre%20Imagenolog%C3%ADa%20Dental." target="_blank" rel="noopener" aria-label="Enviar WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
